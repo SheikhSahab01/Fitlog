@@ -3,10 +3,17 @@ import { getAuth } from 'firebase/auth';
 
 const projectId = import.meta.env.VITE_FIREBASE_PROJECT_ID;
 const configuredProductionAuthDomain = import.meta.env.VITE_FIREBASE_AUTH_DOMAIN_PROD;
-const productionAuthDomain = configuredProductionAuthDomain
-  && configuredProductionAuthDomain !== window.location.hostname
-  ? configuredProductionAuthDomain
-  : `${projectId}.firebaseapp.com`;
+const normalizeAuthDomain = (value: string | undefined) => value
+  ?.trim()
+  .replace(/^https?:\/\//i, '')
+  .replace(/\/.*$/, '')
+  .toLowerCase();
+const appHost = window.location.hostname.toLowerCase();
+const firebaseAuthDomain = `${projectId}.firebaseapp.com`;
+const configuredAuthDomain = normalizeAuthDomain(configuredProductionAuthDomain);
+const productionAuthDomain = configuredAuthDomain && configuredAuthDomain !== appHost
+  ? configuredAuthDomain
+  : firebaseAuthDomain;
 const authDomain = import.meta.env.PROD
   ? productionAuthDomain
   : import.meta.env.VITE_FIREBASE_AUTH_DOMAIN;
