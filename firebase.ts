@@ -1,14 +1,20 @@
 import { getApp, getApps, initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 
+const projectId = import.meta.env.VITE_FIREBASE_PROJECT_ID;
+const configuredProductionAuthDomain = import.meta.env.VITE_FIREBASE_AUTH_DOMAIN_PROD;
+const productionAuthDomain = configuredProductionAuthDomain
+  && configuredProductionAuthDomain !== window.location.hostname
+  ? configuredProductionAuthDomain
+  : `${projectId}.firebaseapp.com`;
 const authDomain = import.meta.env.PROD
-  ? import.meta.env.VITE_FIREBASE_AUTH_DOMAIN_PROD
+  ? productionAuthDomain
   : import.meta.env.VITE_FIREBASE_AUTH_DOMAIN;
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  projectId,
   storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
   messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
   appId: import.meta.env.VITE_FIREBASE_APP_ID,
