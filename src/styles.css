@@ -54,6 +54,24 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .profile-overview-heading span{font-size:9px;letter-spacing:1.2px;color:var(--muted);font-weight:700}
 .profile-overview-heading b{font:700 13px Manrope;margin-top:4px}
 .profile-overview-heading>svg{width:19px;color:var(--purple)}
+.profile-overview-actions{display:flex;align-items:center;gap:10px}
+.profile-metrics-button{border:1px solid #ddd8ff;background:#f3f1ff;color:var(--purple);border-radius:8px;padding:8px 10px;font-size:9px;font-weight:700;display:inline-flex;align-items:center;gap:5px}
+.profile-metrics-button:hover{background:#eae6ff}
+.profile-bmi{display:flex;align-items:center;gap:7px;margin:-4px 0 14px;padding:0}
+.profile-bmi-corner{margin:0;min-height:24px;white-space:nowrap}
+.profile-bmi-corner>span,.profile-bmi-corner>b,.profile-bmi-corner>small{display:inline-flex;align-items:center;line-height:1}
+.profile-bmi-corner>span,.profile-bmi-corner>b{height:24px}
+.profile-bmi>span{font-size:12px;font-weight:700;color:var(--muted)}
+.profile-bmi>b{font:800 15px Manrope;color:var(--ink);margin:0}
+.profile-bmi-status{padding:5px 9px;border-radius:999px;background:#f3f2fb;color:#77718e;font-size:8px;font-weight:700}
+.profile-bmi-status.fit{background:#eaf8f1;color:#218f63}
+.profile-bmi-status.underweight{background:#fff6e9;color:#b17a2b}
+.profile-bmi-status.overweight{background:#fff0f0;color:#c8545d}
+.profile-bmi-status.obese{background:#fff0f0;color:#b54750}
+.profile-metrics-modal .auth-message{margin-top:14px}
+.profile-metrics-form input{display:block;width:100%;height:42px;margin-top:7px;padding:0 42px 0 10px;border:1px solid #e7e7ef;border-radius:9px;background:#fff;color:#303044;font-size:11px;outline:none}
+.profile-metrics-form input:focus{border-color:#9b90ed;box-shadow:0 0 0 3px #eeeaff}
+.profile-metrics-form .profile-input-unit span{top:50%;right:12px}
 .profile-overview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .profile-overview-grid>div{display:flex;align-items:center;gap:10px;padding:12px;background:#f8f7fc;border-radius:11px}
 .profile-overview-icon{width:31px;height:31px;flex:none;border-radius:9px;background:#f0edff;color:var(--purple);display:grid;place-items:center}
@@ -63,6 +81,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .profile-overview-grid b{font-size:10px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dark-mode .profile-overview-grid>div{background:#302e43}
 @media(max-width:700px){.profile-metrics{grid-template-columns:1fr}.profile-overview{padding:15px;margin-bottom:14px}.profile-overview-grid{grid-template-columns:1fr}.profile-overview-grid>div{padding:10px}}
+@media(max-width:700px){.profile-overview-heading{align-items:flex-start;gap:10px}.profile-overview-actions{align-items:flex-end;flex-direction:column}.profile-metrics-button{font-size:8px;padding:7px 8px}.profile-bmi{margin-top:0}}
 .daily-workout-page{padding-top:42px}
 .daily-workout-grid{margin-top:24px;max-width:900px}
 .overview-calendar{margin-top:21px}

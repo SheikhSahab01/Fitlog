@@ -19,6 +19,7 @@ type AuthModalProps = {
   onConfirmPasswordChange: (password: string) => void;
   onModeChange: (mode: AuthMode) => void;
   onSubmit: (event: React.FormEvent<HTMLFormElement>) => void;
+  onGoogleSignIn: () => Promise<void>;
 };
 
 export function AuthModal({
@@ -36,6 +37,7 @@ export function AuthModal({
   onConfirmPasswordChange,
   onModeChange,
   onSubmit,
+  onGoogleSignIn,
 }: AuthModalProps) {
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
@@ -56,6 +58,15 @@ export function AuthModal({
         <span className="landing-modal-eyebrow">YOUR PERSONAL GYM DIARY</span>
         <h2 id="landing-auth-title">{title}</h2>
         <p>{description}</p>
+        {mode !== 'reset' && signupStep !== 'password' && (
+          <>
+            <button className="google-sign-in" type="button" disabled={submitting} onClick={() => void onGoogleSignIn()}>
+              <span className="google-mark" aria-hidden="true">G</span>
+              Continue with Google
+            </button>
+            <div className="auth-divider"><span>or</span></div>
+          </>
+        )}
         <form className="auth-form" onSubmit={onSubmit}>
           {signupStep !== 'password' && (
             <label>

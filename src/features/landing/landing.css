@@ -103,6 +103,13 @@
 .password-field input{padding-right:44px}
 .password-field button{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;background:transparent;color:#77778b;display:grid;place-items:center;cursor:pointer}
 .password-field button svg{width:18px;height:18px}
+.google-sign-in{width:100%;height:44px;margin-top:22px;border:1px solid #dedee8;border-radius:9px;background:#fff;color:#303044;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:9px;cursor:pointer}
+.google-sign-in:hover{background:#f8f8fb;border-color:#cfcfd9}
+.google-sign-in:disabled{opacity:.65;cursor:not-allowed}
+.google-mark{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#4285f4;font-size:13px;font-weight:800;box-shadow:0 0 0 1px #e9e9ef}
+.auth-divider{display:flex;align-items:center;gap:12px;margin:18px 0;color:#9999aa;font-size:9px;text-transform:uppercase}
+.auth-divider::before,.auth-divider::after{content:'';height:1px;background:#ececf3;flex:1}
+.auth-divider span{padding:0 2px}
 @media(max-width:900px){.landing-nav nav{display:none}.landing-hero{grid-template-columns:1fr;padding-top:55px;gap:30px}.landing-hero-copy{text-align:center}.landing-hero-copy>p{margin:auto}.landing-hero-actions,.landing-trust{justify-content:center}.landing-feature-grid{grid-template-columns:repeat(2,1fr)}.landing-benefits{margin:70px 28px;grid-template-columns:1fr}.landing-benefits button{grid-column:1;grid-row:auto;justify-self:start}.landing-float-top{right:10px}.landing-float-bottom{left:10px}}
 @media(max-width:600px){.landing-nav{height:68px;padding:0 18px}.landing-sign-in{padding:9px 12px}.landing-hero{padding:45px 18px 65px}.landing-hero-copy h1{font-size:45px;letter-spacing:-2.5px}.landing-hero-copy>p{font-size:13px}.landing-hero-actions{flex-direction:column;gap:14px}.landing-trust{flex-direction:column;align-items:center;gap:8px}.landing-install-card{width:100%;text-align:left}.landing-hero-art{min-height:420px}.landing-dashboard{padding:16px}.landing-mini-stats{gap:5px}.landing-mini-stats>div{padding:8px}.landing-float{display:none}.landing-section{padding:75px 18px}.landing-section-heading h2{font-size:34px}.landing-feature-grid{grid-template-columns:1fr;margin-top:35px}.landing-steps{grid-template-columns:1fr;margin-top:35px}.landing-benefits{margin:55px 18px;padding:35px 28px}.landing-benefits h2{font-size:33px}.landing-footer{padding:40px 18px;flex-direction:column;gap:18px}.landing-auth-modal{padding:28px 22px}.landing-modal-close{right:14px;top:14px}}
 @media(max-width:600px){.landing-auth-modal input,.landing-auth-modal select,.landing-auth-modal textarea{font-size:16px!important}}

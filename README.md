@@ -30,16 +30,16 @@ npm run preview
 
 ## Firebase authentication
 
-1. Create a Firebase project and enable **Authentication → Sign-in method → Email/Password**.
+1. Create a Firebase project and enable **Authentication → Sign-in method → Email/Password** and **Google**.
 2. In the Email/Password provider settings, enable **Email link (passwordless sign-in)**.
 3. Copy the web app configuration from Firebase project settings.
 4. Copy `.env.example` to `.env.local` and fill in the `VITE_FIREBASE_*` values. Keep `VITE_FIREBASE_AUTH_DOMAIN` for local development and set `VITE_FIREBASE_AUTH_DOMAIN_PROD` in your production hosting environment.
 5. Create a Cloud Firestore database in the Firebase Console.
 6. Deploy `firestore.rules` with Firebase CLI (`npx firebase-tools deploy --only firestore:rules`) or paste its contents into Firestore Rules in the console.
-7. Add your production domain to Firebase Authentication's authorized domains.
+7. Add your production domain to Firebase Authentication's authorized domains and configure the Google OAuth consent screen.
 8. Run `npm run build`.
 
-The create-account flow sends a Firebase email verification link. After opening it, the user sets and confirms a password.
+The create-account flow sends a Firebase email verification link. After opening it, the user sets and confirms a password. Users can also sign in or create an account with Google; popup-blocked browsers automatically fall back to redirect sign-in.
 
 The app renders no FitLog data until Firebase confirms a signed-in user. Authentication is required for both direct access and persisted sessions.
 

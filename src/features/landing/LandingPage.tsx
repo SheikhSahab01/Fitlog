@@ -18,6 +18,7 @@ type LandingPageProps = {
   onConfirmPasswordChange: (password: string) => void;
   onModeChange: (mode: AuthMode) => void;
   onSubmit: (event: React.FormEvent<HTMLFormElement>) => void;
+  onGoogleSignIn: () => Promise<void>;
 };
 
 type InstallPromptEvent = Event & {
@@ -40,6 +41,7 @@ export function LandingPage({
   onConfirmPasswordChange,
   onModeChange,
   onSubmit,
+  onGoogleSignIn,
 }: LandingPageProps) {
   const [authOpen, setAuthOpen] = useState(false);
   const [installPrompt, setInstallPrompt] = useState<InstallPromptEvent | null>(null);
@@ -244,6 +246,7 @@ export function LandingPage({
           onConfirmPasswordChange={onConfirmPasswordChange}
           onModeChange={onModeChange}
           onSubmit={onSubmit}
+          onGoogleSignIn={onGoogleSignIn}
         />
       )}
     </main>
