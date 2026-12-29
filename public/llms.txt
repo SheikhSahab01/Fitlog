@@ -1,0 +1,45 @@
+# FitLog - Personal Gym Diary
+
+> FitLog is a personal workout tracking web application for logging gym sessions, sets, repetitions, attendance, profile measurements, and fitness progress.
+
+## Primary purpose
+
+FitLog helps users record workouts, maintain consistency, review recent workout days, and understand progress without spreadsheets.
+
+## Main features
+
+- Daily workout diary with Present, Missed, and Holiday statuses
+- Exercise and set tracking with weight and reps
+- Kilogram and pound support
+- 30-day workout calendar
+- Workout, attendance, and set totals
+- Muscle-group progress summaries
+- Height, weight, and BMI overview
+- Personal fitness goal preferences
+- Cloud-saved private account data
+- JSON backup export
+- Mobile-friendly installable web app
+
+## Audience
+
+FitLog is intended for gym users who want a simple, private, personal workout diary.
+
+## Product pages
+
+- Home: https://fitlog-v1.vercel.app/
+- Sign in: https://fitlog-v1.vercel.app/#top
+- Features: https://fitlog-v1.vercel.app/#features
+- How it works: https://fitlog-v1.vercel.app/#how-it-works
+- Benefits: https://fitlog-v1.vercel.app/#benefits
+- Coming soon: https://fitlog-v1.vercel.app/#coming-soon
+
+## Planned features
+
+- AI diet plans
+- AI protein intake counting and guidance
+- Community challenges
+- Training reminders
+
+## Author
+
+Created by Asif Sheikh.
